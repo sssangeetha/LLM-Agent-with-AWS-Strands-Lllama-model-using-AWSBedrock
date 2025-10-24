@@ -51,6 +51,7 @@ bedrock-agentcore: The Amazon Bedrock AgentCore runtime
 bedrock-agentcore-starter-toolkit: A toolkit library providing starter templates and examples to help quickly deploy agents using using AgentCore
 
 Run the first cell in the Doc_processor.ipynb Jupyter Notebook to retrieve the AWS Identity and Access Management (IAM) role  assigned to the current SageMaker execution environment. This is the role that the SageMaker notebook will use to interact with AWS resources, and it will be stored in the role variable.
+<img width="1044" height="480" alt="invoke" src="https://github.com/user-attachments/assets/7ac922b2-acd3-4725-a9ca-4968a16fb79a" />
 
 import sagemaker
 role = sagemaker.get_execution_role()
